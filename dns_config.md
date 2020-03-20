@@ -10,7 +10,8 @@
 ***
 
 For our project we made a DNS server with the IP 192.168.1.100 as our DNS(Domain name server) 
-![dns pic](images\1.jpg)
+
+<img src="https://user-images.githubusercontent.com/52023930/77153668-30032900-6ac0-11ea-93e6-fae6553ab3b8.jpg" width=700 height=400 >
 
 Now we have to configure our DNS so we open GUI port (port no. 10000) now we have ,First of all we create a name server by following steps:
 
@@ -36,4 +37,6 @@ Step 4: Now create six domain names as
  
 Now start the DNS server .
 
-				C
+<img src="https://user-images.githubusercontent.com/52023930/77154094-04347300-6ac1-11ea-9a4b-5241607b6932.png" width=700 height=400>
+
+				
